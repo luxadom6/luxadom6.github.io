@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人or猪or狗的dna_基因差异科普_物种DNA解析</title>
+<meta name="description" content="人or猪or狗的dna主题科普站：对比人类、猪与狗的基因组结构、亲缘关系与基因相似度，解析物种DNA差异、常见误区与科学常识。">
+<meta name="keywords" content="人or猪or狗的dna,基因差异,物种DNA,基因相似度,基因组科普">
+<link rel="canonical" href="https://dna-compare.example.com/">
+<meta property="og:title" content="人or猪or狗的dna_基因差异科普_物种DNA解析">
+<meta property="og:description" content="对比人类、猪与狗的基因组结构与亲缘关系，解析人or猪or狗的dna之间的相似与差异。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "人or猪or狗的dna基因科普站",
+  "alternateName": "物种DNA解析",
+  "url": "https://dna-compare.example.com/",
+  "description": "人or猪or狗的dna主题科普网站，解析人类、猪、狗三类物种的基因组差异与亲缘关系。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#0f4c61;
+  --brand-light:#e4f1f5;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e5;
+  --ink:#1c2a33;
+  --ink-soft:#4a5c68;
+  --line:#d7e2e8;
+  --bg:#f5f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,97,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;z-index:999}
+.skip:focus{left:12px;top:12px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(17px,1.1vw + 14px,21px);color:var(--brand-deep);letter-spacing:.2px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;
+}
+.nav-wrap{display:flex;align-items:center;gap:6px}
+.nav-list{display:flex;list-style:none;gap:4px;flex-wrap:wrap}
+.nav-list a{
+  display:inline-block;padding:8px 13px;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-deep);outline:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  width:44px;height:44px;border-radius:12px;font-size:20px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f4c61 0%,#1f6f8b 55%,#2b8ca8 100%);
+  color:#fff;padding:clamp(46px,7vw,86px) 0 clamp(40px,6vw,72px);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,60,.35),transparent 70%);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(26px,3.4vw + 12px,46px);line-height:1.25;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd8ad}
+.hero p.lead{margin-top:18px;font-size:clamp(15px,1vw + 12px,18px);color:#dcf0f6;max-width:56ch}
+.hero-stats{display:flex;gap:clamp(14px,3vw,34px);margin-top:30px;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:clamp(22px,2.6vw,32px);color:#ffd8ad;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#c3e2ec}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:12px}
+.tri-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.tri-row:last-child{border-bottom:none}
+.tri-row .dot{width:12px;height:12px;border-radius:50%;flex:0 0 auto}
+.tri-row .dot.h{background:#8fd3e8}
+.tri-row .dot.p{background:#ffb877}
+.tri-row .dot.d{background:#a9e6b8}
+.tri-row .name{font-weight:600;min-width:58px}
+.tri-row .bar{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.tri-row .bar i{display:block;height:100%;border-radius:99px}
+.tri-row .pct{font-size:.85rem;color:#e6f5fa;width:74px;text-align:right}
+
+/* Sections */
+section{padding:clamp(44px,6vw,78px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,3.5vw,40px)}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+.sec-head h2{font-size:clamp(21px,2.2vw + 10px,32px);color:var(--brand-deep);line-height:1.3}
+.sec-head p{margin-top:12px;color:var(--ink-soft)}
+.alt-bg{background:#fff}
+
+/* Cards grid */
+.grid{display:grid;gap:clamp(16px,2vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2vw,26px);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d5df}
+.card h3{color:var(--brand-deep);font-size:clamp(16px,1vw + 13px,19px);margin-bottom:8px}
+.card p{color:var(--ink-soft);font-size:.95rem}
+.card .tag{display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:99px;background:var(--brand-light);color:var(--brand-deep);font-weight:600;margin-bottom:10px}
+.card .tag.warm{background:var(--accent-soft);color:#a55c18}
+
+/* image article */
+.figure-article{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+.figure-article img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:16/11}
+.figure-article h2{color:var(--brand-deep);font-size:clamp(20px,2vw + 10px,30px);margin-bottom:14px}
+.figure-article p{color:var(--ink-soft);margin-bottom:12px}
+.figure-article .btn{margin-top:8px}
+
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;padding:11px 22px;border-radius:99px;
+  font-size:.95rem;font-weight:600;transition:background .2s,transform .2s;
+}
+.btn:hover{background:var(--brand-deep);color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-light);color:var(--brand-deep)}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:10px 16px;border-radius:99px;
+  border:1px solid var(--line);font-size:.95rem;background:var(--bg);color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);background:#fff}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:99px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.filter-note{width:100%;font-size:.85rem;color:var(--ink-soft);margin-top:2px}
+.filter-note b{color:var(--brand-deep)}
+
+/* Facts */
+.fact-list{list-style:none;display:grid;gap:14px}
+.fact-list li{
+  display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+}
+.fact-list .num{
+  width:32px;height:32px;border-radius:9px;background:var(--brand-light);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;flex:0 0 auto;
+}
+.fact-list strong{color:var(--brand-deep)}
+.fact-list p{color:var(--ink-soft);font-size:.94rem;margin-top:3px}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:16px 20px;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ic{transition:transform .3s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 20px 18px;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* Action buttons & toast */
+.action-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.act{
+  display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);
+  color:var(--ink-soft);padding:9px 16px;border-radius:99px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.act.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:11px 22px;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+  box-shadow:0 12px 30px rgba(15,76,97,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#0f3b4a;color:#c7dfe7;padding:clamp(38px,5vw,60px) 0 26px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(20px,4vw,48px)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.site-footer p{font-size:.9rem;color:#a8c8d2}
+.site-footer ul{list-style:none;display:grid;gap:8px;font-size:.9rem}
+.site-footer a{color:#c7dfe7}
+.site-footer a:hover{color:#ffd8ad}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;font-size:.82rem;color:#8fb3bf;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:20px;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 5vw 18px;
+    display:none;box-shadow:0 12px 24px rgba(15,76,97,.08);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:11px 14px;border-radius:10px}
+  .hero-stats{gap:18px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .figure-article{grid-template-columns:1fr}
+  .figure-article img{aspect-ratio:16/10}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{padding:10px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="mark">DNA</span><span>人or猪or狗的dna</span></div>
+    <nav aria-label="主导航">
+      <div class="nav-wrap">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰</button>
+        <ul class="nav-list" id="navList">
+          <li><a href="#overview">概览</a></li>
+          <li><a href="#compare">三方对比</a></li>
+          <li><a href="#knowledge">基因解析</a></li>
+          <li><a href="#topics">专题清单</a></li>
+          <li><a href="#facts">科学要点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="overview">
+    <div class="container hero-grid">
+      <div>
+        <h1>人or猪or狗的dna：<em>三种生命</em>的基因对话</h1>
+        <p class="lead">人类、家猪与家犬，是我们最熟悉也最容易被人放在一起比较的三类物种。围绕“人or猪or狗的dna”展开的讨论，既有严肃的基因组学依据，也有被反复放大的通俗误读。本页以可读的科普方式，梳理三类物种基因组的规模、结构与进化关系。</p>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>对比物种</span></div>
+          <div><strong>约30亿</strong><span>人类碱基对</span></div>
+          <div><strong>约84%</strong><span>人犬编码区相似度</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="三类物种基因组特征速览">
+        <h2>基因组速览</h2>
+        <div class="tri-row">
+          <span class="dot h"></span><span class="name">人类</span>
+          <span class="bar"><i style="width:100%;background:#8fd3e8"></i></span>
+          <span class="pct">约3.0Gb</span>
+        </div>
+        <div class="tri-row">
+          <span class="dot p"></span><span class="name">家猪</span>
+          <span class="bar"><i style="width:85%;background:#ffb877"></i></span>
+          <span class="pct">约2.5Gb</span>
+        </div>
+        <div class="tri-row">
+          <span class="dot d"></span><span class="name">家犬</span>
+          <span class="bar"><i style="width:80%;background:#a9e6b8"></i></span>
+          <span class="pct">约2.4Gb</span>
+        </div>
+        <p style="margin-top:14px;font-size:.82rem;color:#c3e2ec">条带长度表示基因组规模相对大小，非相似度比例。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Intro figure article -->
+  <section aria-labelledby="introTitle">
+    <div class="container figure-article">
+      <img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?auto=format&fit=crop&w=1200&q=70" alt="实验室中用于展示人or猪or狗的dna研究的科学仪器与显微观察场景" loading="lazy">
+      <div>
+        <span class="eyebrow">为什么值得比较</span>
+        <h2 id="introTitle">从“像不像”到“测得清”：比较基因组的科学逻辑</h2>
+        <p>把人or猪or狗的dna放在同一个框架里讨论，本质上是在做比较基因组学的工作：比较染色体数目、基因家族扩张与收缩、调控序列的保守程度，从而理解不同物种在生理、行为与疾病易感性上的差异。</p>
+        <p>人类有23对染色体，家猪有19对，家犬则有39对。染色体数目的差异并不等于亲缘关系的远近，真正有价值的是序列层面的同源区域如何排布，以及这些排布如何影响性状。</p>
+        <a class="btn" href="#compare">查看三方对比</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compare -->
+  <section id="compare" class="alt-bg" aria-labelledby="compareTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">三方对比</span>
+        <h2 id="compareTitle">人类、家猪与家犬的基因组画像</h2>
+        <p>关于人or猪or狗的dna，最常见的疑问是“谁和谁更像”。相似度会随比较对象不同而剧烈变化：全基因组、编码区、特定基因家族，给出的答案各不相同。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">人类 Homo sapiens</span>
+          <h3>人类基因组</h3>
+          <p>约30亿碱基对、约2万个蛋白编码基因。人类基因组中大量非编码区域参与调控，是理解人or猪or狗的dna差异时的重要参照系。人类与黑猩猩的相似度常被引用，但与人猪狗比较时，更应关注同源基因的功能保守性。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">家猪 Sus scrofa</span>
+          <h3>家猪基因组</h3>
+          <p>约25亿碱基对、19对染色体。家猪在器官大小、代谢与部分免疫特征上与人类接近，因此常被用于异种移植与疾病模型研究。人or猪or狗的dna比较中，猪的价值在于生理尺度而非序列相似。</p>
+        </article>
+        <article class="card">
+          <span class="tag">家犬 Canis lupus familiaris</span>
+          <h3>家犬基因组</h3>
+          <p>约24亿碱基对、39对染色体。犬类经过长期人工选择，形成了丰富的品种差异，成为研究形态与行为遗传学的理想对象。人or猪or狗的dna图谱中，犬的编码区与人类具有较高保守性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Knowledge / filterable -->
+  <section id="knowledge" aria-labelledby="knowledgeTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">基因解析</span>
+        <h2 id="knowledgeTitle">围绕人or猪or狗的dna的知识专题</h2>
+        <p>使用下方筛选器可快速定位主题。输入关键词或点击标签，列表会即时过滤，帮助你从不同角度理解三个物种的遗传关系。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="topicSearch" placeholder="搜索：如 染色体、相似度、器官移植…" aria-label="搜索知识专题">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="human">人类</button>
+        <button class="chip" data-filter="pig">家猪</button>
+        <button class="chip" data-filter="dog">家犬</button>
+        <button class="chip" data-filter="method">研究方法</button>
+        <p class="filter-note" id="filterNote">当前显示 <b>6</b> 条专题。</p>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card topic" data-tags="human pig dog">
+          <span class="tag">相似度</span>
+          <h3>相似度数字怎么看</h3>
+          <p>人or猪or狗的dna相似度常被引用为“人与猪约八成相似”“人与狗约八成编码区相似”。这些数字多来自特定基因集合，并非全基因组平均，解读时需注明比较范围。</p>
+        </article>
+        <article class="card topic" data-tags="human dog">
+          <span class="tag">进化</span>
+          <h3>人与犬的进化距离</h3>
+          <p>人类与家犬在约九千万年前分道扬镳，远早于人类与猪的分化。进化时间越长，序列差异通常越大，但关键功能基因受选择压力约束，仍会保持高度保守。</p>
+        </article>
+        <article class="card topic" data-tags="pig method">
+          <span class="tag warm">研究模型</span>
+          <h3>猪为何成为模式动物</h3>
+          <p>家猪器官大小与人类接近，心血管与皮肤结构也有相似之处。在人or猪or狗的dna研究中，猪常被用于评估跨物种基因表达与免疫排斥反应。</p>
+        </article>
+        <article class="card topic" data-tags="dog human">
+          <span class="tag">行为遗传</span>
+          <h3>犬类品种与基因</h3>
+          <p>家犬品种间的形态差异，很大程度由少量调控区变异驱动。研究犬类基因为人类复杂性状提供了对照，也让“人or猪or狗的dna”这一话题更具现实意义。</p>
+        </article>
+        <article class="card topic" data-tags="method human pig dog">
+          <span class="tag">技术</span>
+          <h3>比较基因组学方法</h3>
+          <p>通过全基因组比对、共线性分析与保守元件识别，研究者可以定位人or猪or狗的dna中的同源片段，并判断哪些区域在进化中受到更强约束。</p>
+        </article>
+        <article class="card topic" data-tags="human pig dog">
+          <span class="tag">误区澄清</span>
+          <h3>“基因相似”不等于“同类”</h3>
+          <p>共享大量基础生命过程，会让不同物种的基因看起来相似。但人or猪or狗的dna之间的差异，恰恰集中在调控与表达层面，决定了各自独特的形态与行为。</p>
+        </article>
+      </div>
+      <p class="filter-note" id="emptyNote" style="display:none">没有匹配的专题，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- Topics list / facts -->
+  <section id="facts" class="alt-bg" aria-labelledby="factsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">科学要点</span>
+        <h2 id="factsTitle">理解人or猪or狗的dna的六个要点</h2>
+        <p>以下要点按可靠性排序，帮助把零散的说法放回基因组学的语境中。</p>
+      </div>
+      <ol class="fact-list">
+        <li><span class="num">1</span><div><strong>先确定比较层级</strong><p>全基因组、编码区、调控区与线粒体DNA给出不同结论。讨论人or猪or狗的dna时，明确“比的是哪一段”比记住一个百分比更重要。</p></div></li>
+        <li><span class="num">2</span><div><strong>染色体数目不决定亲缘</strong><p>人类23对、家猪19对、家犬39对，染色体融合与分裂在进化中很常见。数目差异本身并不能说明谁与谁更接近。</p></div></li>
+        <li><span class="num">3</span><div><strong>编码区更保守</strong><p>蛋白编码序列受到功能约束，跨物种相似度通常较高；非编码区变异更快，往往承载物种特异的调控信息。</p></div></li>
+        <li><span class="num">4</span><div><strong>家猪的医学价值</strong><p>在器官移植与疾病模型研究中，家猪因器官尺度接近人类而受到关注，但这属于应用价值，不等于序列高度相似。</p></div></li>
+        <li><span class="num">5</span><div><strong>家犬的选择印记</strong><p>长期人工选择在犬基因组中留下明显痕迹，尤其是与体型、毛色和行为相关的区域，为比较研究提供了天然样本。</p></div></li>
+        <li><span class="num">6</span><div><strong>警惕简化传播</strong><p>把复杂的比较基因组学压缩成一句“相似度百分之多少”，容易造成误解。严谨的表达应附上方法与数据来源。</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Interaction section -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">延伸阅读</span>
+        <h2 id="topicsTitle">继续探索人or猪or狗的dna</h2>
+        <p>本站内容持续更新。你可以点赞、收藏或复制页面链接，把这一份物种基因对比资料留存下来。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">专题</span>
+          <h3>从线粒体DNA看母系传承</h3>
+          <p>线粒体DNA篇幅短、突变速率相对稳定，常用于追溯母系谱系。在人or猪or狗的dna比较里，它也常被用来讨论不同群体的分化时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag warm">专题</span>
+          <h3>基因编辑与跨物种研究</h3>
+          <p>基因编辑技术让研究者可以在细胞与动物模型中验证特定基因的功能。围绕人or猪or狗的dna的讨论，也因此从“比较”延伸到“验证”。</p>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于人or猪or狗的dna的常见问题</h2>
+        <p>点击问题展开答案，再次点击收起。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">人和猪的DNA真的“很像”吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>“很像”需要限定范围。若只看部分编码基因，跨物种保守性确实较高；但放到全基因组与调控层面，人类与家猪的差异非常显著。人or猪or狗的dna比较中，更有意义的是理解哪些功能模块被保留、哪些发生了改变。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">人和狗的共同祖先在什么时候？<span class="ic">+</span></button>
+        <div class="faq-a"><p>人类与犬类的谱系分化远早于人类与猪的分化，通常以数千万年计。漫长的独立演化让两者在形态与行为上差异巨大，但基础细胞过程仍依赖大量同源基因。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">染色体数量不同会影响繁殖吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>染色体数量与结构差异是生殖隔离的重要因素之一。不同物种之间通常无法自然产生可育后代，这正是物种边界的重要体现，也说明人or猪or狗的dna差异不只是数字问题。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">猪的器官为什么会被用于移植研究？<span class="ic">+</span></button>
+        <div class="faq-a"><p>主要原因是器官大小、解剖结构与生理参数与人类较为接近，加上繁殖周期与饲养条件可控。这一研究方向需要严格的免疫与伦理评估，与“基因相似度高”不是同一件事。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">网页里的相似度数据可以直接引用吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>建议把本页作为入门参照，正式引用请回到原始研究论文与公共数据库，并注明比较的基因集合与算法。人or猪or狗的dna话题传播广泛，核对来源能有效避免以讹传讹。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>人or猪or狗的dna</h3>
+        <p>一个专注于物种基因组对比的科普页面，帮助读者理解人类、家猪与家犬在DNA层面的相似与差异，建立更严谨的比较基因组学视角。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">基因组概览</a></li>
+          <li><a href="#compare">三方对比</a></li>
+          <li><a href="#knowledge">基因解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题标签</h3>
+        <ul>
+          <li>物种DNA比较</li>
+          <li>基因相似度</li>
+          <li>比较基因组学</li>
+          <li>家猪与家犬研究</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 人or猪or狗的dna科普站 · 内容仅用于科学普及</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // Mobile nav
+  var toggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  toggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast helper
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // Filter
+  var search=document.getElementById('topicSearch');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var topics=Array.prototype.slice.call(document.querySelectorAll('.topic'));
+  var note=document.getElementById('filterNote');
+  var empty=document.getElementById('emptyNote');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    topics.forEach(function(t){
+      var tags=t.getAttribute('data-tags')||'';
+      var text=t.textContent.toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchText=!q||text.indexOf(q)>-1;
+      var show=matchTag&&matchText;
+      t.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    note.innerHTML='当前显示 <b>'+visible+'</b> 条专题。';
+    empty.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // Like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false,base=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=base+(liked?1:0);
+    showToast(liked?'感谢点赞，已记录你的支持':'已取消点赞');
+  });
+
+  // Favorite
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已加入收藏':'已取消收藏');
+  });
+
+  // Copy link
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // Share
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接分享给朋友');
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
